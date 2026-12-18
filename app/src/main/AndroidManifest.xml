@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="com.picovr.permission.HAND_TRACKING" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+
+    <application
+        android:name=".MemoryApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="false"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Memory">
+
+        <!-- Progressive blends every entity. Reserve only the final dial step
+             for switching, and animate the scenery inside the app. -->
+        <!-- Each SpatialLaunchActivity mounts a whole Stage. Reuse the top
+             instance on return from Home. Leave permission and import dialogs
+             above it in place when the launcher brings this task forward. -->
+        <activity
+            android:name=".MainActivity"
+            android:launchMode="singleTop"
+            android:configChanges="screenLayout|screenSize|smallestScreenSize|orientation|keyboard|keyboardHidden"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <meta-data android:name="pico.spatial.stage.id" android:value="Memory" />
+            <meta-data android:name="pico.spatial.stage.style" android:value="2" />
+            <!-- Let PICO composite the user's real hands for the entire Stage. -->
+            <meta-data android:name="pico.spatial.stage.upperlimb" android:value="1" />
+            <meta-data android:name="pico.spatial.stage.immersion" android:value="100" />
+            <meta-data android:name="pico.spatial.stage.immersion_min" android:value="99" />
+            <meta-data android:name="pico.spatial.stage.immersion_max" android:value="100" />
+        </activity>
+
+        <activity
+            android:name=".PhoneInboxActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:theme="@style/Theme.Memory.Picker" />
+        <activity
+            android:name=".PickerActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:theme="@style/Theme.Memory.Picker" />
+        <activity
+            android:name=".ShareActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:theme="@style/Theme.Memory.Picker">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+                <data android:mimeType="video/*" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

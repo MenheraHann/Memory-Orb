@@ -1,0 +1,56 @@
+Memory Orb  ·  体验相册
+5 段有声空间视频和 8 张双目空间照片，已获授权收录。
+
+视频保留双目画面和现场原声。猫咪、划船、雪景重新编码并调整了原声音量。
+立体照片由左右眼原图对齐、裁切并封装为 HEIC，部分拍摄参数为估算值。
+
+美网现场  ·  UploadVR  ·  01-美网现场-Alanis-Hamilton-2025_ASV.mp4
+https://www.uploadvr.com/3d-spatial-videos-us-open-tennis-vision-pro/
+
+云海雪道  ·  Tex3D  ·  Sunny day in the mountains
+https://stereopix.net/photo:gj251JUfcn/
+
+金色蝴蝶兰  ·  JImSwallow  ·  Floral Series #1 repost
+https://stereopix.net/photo:LapO9R0kvf/
+
+猫咪日常  ·  Michael Verdi  ·  cats-spatial.mov
+https://michaelverdi.com/spatial-videos/
+
+翡翠河上的石桥  ·  VasuVR  ·  SL09-Napoleon bridge Kobarid-Soca river and bridge view to North-3 3D.jpg
+https://commons.wikimedia.org/wiki/File:SL09-Napoleon_bridge_Kobarid-Soca_river_and_bridge_view_to_North-3_3D.jpg
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+雨后的暮色  ·  iBen  ·  evening light
+https://stereopix.net/photo:CLybZiPaYk/
+
+水上划船  ·  Michael Verdi  ·  rowing-spatial.mov
+https://michaelverdi.com/spatial-videos/
+
+苔林小径  ·  JImSwallow  ·  Sweet Creek Falls Path
+https://stereopix.net/photo:LapO9BCyMp/
+
+雪地企鹅  ·  MaxPow  ·  Gentoo Penguin
+https://stereopix.net/photo:W1mPHBqt8O/
+
+雪景  ·  Michael Verdi  ·  snow-spatial.mov
+https://michaelverdi.com/spatial-videos/
+
+帆船与桅杆  ·  VasuVR  ·  NL6-R-17 Rijksmuseum models warships and boats 3D.jpg
+https://commons.wikimedia.org/wiki/File:NL6-R-17_Rijksmuseum_models_warships_and_boats_3D.jpg
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+龙舌兰的叶心  ·  VasuVR  ·  SW45-G-48-Jardin Botanique Geneva Agave attenuata.jpg
+https://commons.wikimedia.org/wiki/File:SW45-G-48-Jardin_Botanique_Geneva_Agave_attenuata.jpg
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+灯塔与海浪  ·  Apple  ·  spatial_lighthouse_flowers_waves_short.mov
+https://developer.apple.com/documentation/avfoundation/processing-spatial-video-with-a-custom-video-compositor
+
+《灯塔与海浪》
+Copyright © 2025 Apple Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
