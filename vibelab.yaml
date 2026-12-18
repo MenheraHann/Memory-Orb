@@ -1,0 +1,35 @@
+app:
+  id: "7720690598625378313"
+  name: "Memory Orb"
+  slogan: "把回忆捧在手里，在星空下重温你的空间照片和视频。"
+  description: |-
+    【PICO Space Program 参赛作品】猫咪在窗边打盹，船桨划过水面，雪落在林间。在 Memory Orb 里，每张照片、每段视频都藏在一颗玻璃球里。
+
+    伸手捏起一颗，或注视远处的球，隔空捏合，等它飞到手边。把球放进光柱，画面就在星空下展开。播放有声视频时，你也能听见拍摄时的声音。
+
+    沿着时间轨道翻找过去，给喜欢的瞬间标上颜色。轻点放映架上的球，写下那天没来得及说的话。
+
+    首次打开即可体验 8 张空间照片和 5 段有声空间视频。也可以从掌边菜单载入自己的照片与视频，换成属于你的相册。
+  tags: [ vibelab_server_vibe_app_tag_media_entertainment ]
+  category: application
+  icon: publishing/icon.png
+  landscape: publishing/landscape.jpg
+  detail_images:
+    - publishing/01.jpg
+    - publishing/02.jpg
+    - publishing/03.jpg
+    - publishing/04.jpg
+    - publishing/05.jpg
+  videos: []
+version:
+  name: "1.0.0"
+  notes: "首次发布。支持直接捏取与注视后隔空捏合、空间照片与视频放映、时间和颜色轨道浏览、文字备注及本地相册载入。内置五页图文教程与 13 个体验素材。"
+  review_notes: "建议开启手部追踪。处理首次手部追踪提示后会显示新手引导，空手翻掌后点腕边问号可以重看。无需登录或授权图库即可体验预载相册。可捏住玻璃球放入光柱进行放映，点放映架上的球可添加色标或文字备注。若需测试本地相册，请在掌边菜单点载入，按提示确认并授权。"
+build:
+  repo_url: "https://github.com/MenheraHann/Memory-Orb"
+  repo_visibility: private
+  tech_stack: android_spatial
+  ai_tool: "Codex CLI"
+  ai_model: "GPT-6"
+  features: [ hand_tracking ]
+  teammates: []
