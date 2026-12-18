@@ -22,12 +22,12 @@ app:
     - publishing/05.jpg
   videos: []
 version:
-  name: "1.0.0"
+  name: "1.0.1"
   notes: "首次发布。支持直接捏取与注视后隔空捏合、空间照片与视频放映、时间和颜色轨道浏览、文字备注及本地相册载入。内置五页图文教程与 13 个体验素材。"
   review_notes: "建议开启手部追踪。处理首次手部追踪提示后会显示新手引导，空手翻掌后点腕边问号可以重看。无需登录或授权图库即可体验预载相册。可捏住玻璃球放入光柱进行放映，点放映架上的球可添加色标或文字备注。若需测试本地相册，请在掌边菜单点载入，按提示确认并授权。"
 build:
   repo_url: "https://github.com/MenheraHann/Memory-Orb"
-  repo_visibility: private
+  repo_visibility: public
   tech_stack: android_spatial
   ai_tool: "Codex CLI"
   ai_model: "GPT-6"

@@ -16,8 +16,8 @@ android {
         minSdk = 35
         targetSdk = 35
         testInstrumentationRunner = "com.wultonhan.memory.ShowcaseCheck"
-        versionCode = 81
-        versionName = "1.0.0"
+        versionCode = 82
+        versionName = "1.0.1"
         resValue("string", "product_name", rootProject.name)
         resValue("string", "app_name", rootProject.name)
 
